@@ -1,0 +1,19 @@
+# Contributing to Snip
+
+Thanks for your interest in contributing! Snip is intentionally small and approachable — the goal is to make it easy for developers to understand the codebase and contribute meaningful improvements.
+
+This document outlines how to get started, how to run the project locally, and how to propose changes.
+
+---
+
+## 🧰 Development Setup
+
+### Requirements
+- Go 1.20+
+- SQLite (via `github.com/mattn/go-sqlite3`, requires a C compiler)
+- Git
+
+### Clone the repo
+```bash
+git clone https://github.com/rexdavinci/snip.git
+cd snip
